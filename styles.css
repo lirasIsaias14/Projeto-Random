@@ -1,0 +1,91 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+}
+
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+    outline: none;
+
+}
+
+body {
+    margin: 21em 0;
+    background: linear-gradient(165deg, #00b061, #60bd4b, #98c831, #d0cf17);
+}
+
+.logo-img {
+    display: block;
+    width: 225px;
+    margin: 46px auto;
+}
+
+section {
+    display: block;
+}
+
+p {
+    font-size: 20px;
+    color: #FFF;
+    text-align: center;
+}
+
+label {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 10px;
+}
+
+input {
+    width: 128px;
+    padding: 10px 11px 11px 14px;
+    text-align: center;
+    font-size: 15px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    background: rgba(255, 255, 255, 0.25);
+    color: white
+}
+
+input::placeholder {
+    color: white;
+}
+
+
+button {
+    display: block;
+    margin: 15px auto 20px;
+    padding: 14px 11.6em;
+    border-radius: 10px;
+    border: 0;
+    background-color: #00b061;
+    letter-spacing: 1.5px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    box-shadow: #006839 0px 10px 0px 0px;
+    color: hsl(0, 0%, 100%);
+    cursor: pointer;
+}
+
+button:hover {
+    box-shadow: #006839 0px 7px 0px 0px;
+}
+
+button:active {
+    background-color: #008a4c;
+    /*50, 168, 80*/
+    box-shadow: #005831 0px 0px 0px 0px;
+    transform: translateY(5px);
+    transition: 200ms;
+}
